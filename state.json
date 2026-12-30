@@ -1,0 +1,129 @@
+{
+ "blocks": {
+  "agents": {
+   "1.1.0-preview.4": {
+    "commit": "948f8f962d",
+    "date": "2026-12-30",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   }
+  },
+  "feed": {
+   "1.1.0-preview.4": {
+    "commit": "948f8f962d",
+    "date": "2026-12-30",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   }
+  },
+  "notes": {
+   "1.1.0-preview.4": {
+    "commit": "948f8f962d",
+    "date": "2026-12-30",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   }
+  },
+  "reverb": {
+   "1.1.0-preview.4": {
+    "commit": "8a353db6e5",
+    "date": "2026-12-30",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   }
+  },
+  "rex-agents": {
+   "1.1.0-preview.4": {
+    "commit": "d7b0ebaa12",
+    "date": "2026-12-30",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   }
+  },
+  "rex-roster": {
+   "1.1.0-preview.4": {
+    "commit": "ad172f533e",
+    "date": "2026-12-30",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   }
+  },
+  "rex-sidebar": {
+   "1.1.0-preview.4": {
+    "commit": "e4da842310",
+    "date": "2026-12-30",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   }
+  },
+  "rex-wpm": {
+   "1.1.0-preview.4": {
+    "commit": "aabc858a74",
+    "date": "2026-12-30",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   }
+  },
+  "rexkit-chat": {
+   "1.1.0-preview.4": {
+    "commit": "948f8f962d",
+    "date": "2026-12-30",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   }
+  },
+  "rexkit-projects": {
+   "1.1.0-preview.4": {
+    "commit": "d13527f4d9",
+    "date": "2026-12-30",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   }
+  },
+  "rexkit-review": {
+   "1.1.0-preview.4": {
+    "commit": "948f8f962d",
+    "date": "2026-12-30",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   }
+  },
+  "rexkit-usage": {
+   "1.1.0-preview.4": {
+    "commit": "948f8f962d",
+    "date": "2026-12-30",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   }
+  }
+ },
+ "last": {
+  "agents": "1.1.0-preview.4",
+  "feed": "1.1.0-preview.4",
+  "notes": "1.1.0-preview.4",
+  "reverb": "1.1.0-preview.4",
+  "rex-agents": "1.1.0-preview.4",
+  "rex-roster": "1.1.0-preview.4",
+  "rex-sidebar": "1.1.0-preview.4",
+  "rex-wpm": "1.1.0-preview.4",
+  "rexkit-chat": "1.1.0-preview.4",
+  "rexkit-projects": "1.1.0-preview.4",
+  "rexkit-review": "1.1.0-preview.4",
+  "rexkit-usage": "1.1.0-preview.4"
+ },
+ "versions": [
+  "1.1.0-preview.4"
+ ]
+}
