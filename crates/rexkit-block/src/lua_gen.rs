@@ -457,6 +457,8 @@ local MOUSE_KINDS = {{ press = "down", release = "up", motion = "drag", drag = "
 -- Returns nil for events that MouseEvent has no kind for.
 local function mouse_event(ev)
   local kind = MOUSE_KINDS[ev.kind]
+  -- Rex reports a drag as a move with a button.
+  if ev.kind == "move" and ev.button then kind = "drag" end
   if ev.kind == "wheel" and (ev.dy or 0) ~= 0 then
     kind = ev.dy < 0 and "scrollup" or "scrolldown"
   end
@@ -713,6 +715,12 @@ mod tests {
         assert!(lua.contains(r#"{ topic = "selection", title = "Ask \"why\"" },"#));
         assert!(lua.contains("block_message = {"));
         assert!(!generate_block_lua(&spec()).contains("block_actions"));
+    }
+
+    #[test]
+    fn a_move_with_a_button_is_a_drag() {
+        let lua = generate_block_lua(&spec());
+        assert!(lua.contains(r#"if ev.kind == "move" and ev.button then kind = "drag" end"#));
     }
 
     #[test]
